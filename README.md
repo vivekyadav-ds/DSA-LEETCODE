@@ -47,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/Vivek4715/DSA-LEETCODE/tree/main/0014-longest-common-prefix/) | Easy |
 | [0031-next-permutation](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0053-maximum-subarray) |
+| [0088-merge-sorted-array](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Vivek4715/DSA-LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0912-sort-an-array](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -63,6 +64,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Vivek4715/DSA-LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/Vivek4715/DSA-LEETCODE/tree/main/0242-valid-anagram/) | Easy |
 | [0912-sort-an-array](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0912-sort-an-array) |
@@ -132,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0031-next-permutation](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0088-merge-sorted-array](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0234-palindrome-linked-list) |
