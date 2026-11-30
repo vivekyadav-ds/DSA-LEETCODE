@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0031-next-permutation](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Vivek4715/DSA-LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0912-sort-an-array](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0912-sort-an-array) |
@@ -130,6 +131,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/vivekyadav-ds/DSA-LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
 | ------- |
